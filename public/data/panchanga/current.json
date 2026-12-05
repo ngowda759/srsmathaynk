@@ -2,52 +2,52 @@
   "metadata": {
     "generator": "Rayara Panchanga Engine",
     "version": "1.0.0",
-    "generated_at": "2026-12-04T23:23:38.663558",
-    "valid_for": "2026-12-04",
+    "generated_at": "2026-12-05T01:13:19.541248",
+    "valid_for": "2026-12-05",
     "timezone": "Asia/Kolkata"
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "location": {
     "latitude": 13.1005,
     "longitude": 77.5963,
     "timezone": "Asia/Kolkata"
   },
   "weekday": {
-    "english": "Friday",
-    "sanskrit": "Shukravara",
-    "number": 5
+    "english": "Saturday",
+    "sanskrit": "Shanivara",
+    "number": 6
   },
   "sun": {
-    "sunrise": "2026-12-04T06:31:25.159291+05:30",
-    "sunset": "2026-12-04T17:47:55.169103+05:30",
-    "day_duration_hours": 11.275
+    "sunrise": "2026-12-05T06:31:58.189690+05:30",
+    "sunset": "2026-12-05T17:48:11.382131+05:30",
+    "day_duration_hours": 11.2703
   },
   "tithi": {
-    "number": 26,
-    "name": "Krishna Ekadashi",
+    "number": 27,
+    "name": "Krishna Dvadashi",
     "paksha": "Krishna",
-    "start": "2026-12-03T23:04:02.923070+05:30",
-    "end": "2026-12-04T23:45:16.164896+05:30"
+    "start": "2026-12-04T23:45:15.797205+05:30",
+    "end": "2026-12-06T00:52:29.976531+05:30"
   },
   "nakshatra": {
-    "number": 13,
-    "name": "Hasta",
+    "number": 14,
+    "name": "Chitra",
     "pada": 4,
-    "lord": "Moon",
-    "start": "2026-12-03T09:23:37.141995+05:30",
-    "end": "2026-12-04T10:22:47.922896+05:30"
+    "lord": "Mars",
+    "start": "2026-12-04T10:22:48.434098+05:30",
+    "end": "2026-12-05T11:48:50.250156+05:30"
   },
   "yoga": {
-    "number": 3,
-    "name": "Ayushman",
-    "start": "2026-12-03T09:14:58.587334+05:30",
-    "end": "2026-12-04T08:23:06.379954+05:30"
+    "number": 4,
+    "name": "Saubhagya",
+    "start": "2026-12-04T08:23:06.012264+05:30",
+    "end": "2026-12-05T07:52:45.797111+05:30"
   },
   "karana": {
-    "number": 1,
-    "name": "Bava",
-    "start": "2026-12-03T23:04:02.923070+05:30",
-    "end": "2026-12-04T11:21:10.364329+05:30"
+    "number": 3,
+    "name": "Kaulava",
+    "start": "2026-12-04T23:45:15.797205+05:30",
+    "end": "2026-12-05T12:15:50.953294+05:30"
   },
   "masa": {
     "number": 8,
@@ -62,26 +62,26 @@
   },
   "rahu_kalam": {
     "name": "Rahu Kalam",
-    "start": "2026-12-04T10:45:06.409299+05:30",
-    "end": "2026-12-04T12:09:40.159289+05:30",
+    "start": "2026-12-05T09:21:01.459677+05:30",
+    "end": "2026-12-05T10:45:33.094691+05:30",
     "is_auspicious": false
   },
   "yama_gandam": {
     "name": "Yama Gandam",
-    "start": "2026-12-04T07:55:58.909281+05:30",
-    "end": "2026-12-04T09:20:32.659310+05:30",
+    "start": "2026-12-05T06:31:58.189690+05:30",
+    "end": "2026-12-05T07:56:29.824703+05:30",
     "is_auspicious": false
   },
   "gulika_kalam": {
     "name": "Gulika Kalam",
-    "start": "2026-12-04T07:55:58.909281+05:30",
-    "end": "2026-12-04T09:20:32.659310+05:30",
+    "start": "2026-12-05T06:31:58.189690+05:30",
+    "end": "2026-12-05T07:56:29.824703+05:30",
     "is_auspicious": false
   },
   "abhijit_muhurat": {
     "name": "Abhijit Muhurat",
-    "start": "2026-12-04T11:47:07.159305+05:30",
-    "end": "2026-12-04T12:32:13.159313+05:30",
+    "start": "2026-12-05T11:47:32.293709+05:30",
+    "end": "2026-12-05T12:32:37.165700+05:30",
     "is_auspicious": true
   },
   "durmuhurta": [],
