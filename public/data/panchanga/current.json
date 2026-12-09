@@ -2,58 +2,58 @@
   "metadata": {
     "generator": "Rayara Panchanga Engine",
     "version": "1.0.0",
-    "generated_at": "2026-12-08T23:43:35.197696",
-    "valid_for": "2026-12-08",
+    "generated_at": "2026-12-09T00:51:31.822927",
+    "valid_for": "2026-12-09",
     "timezone": "Asia/Kolkata"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "location": {
     "latitude": 13.1005,
     "longitude": 77.5963,
     "timezone": "Asia/Kolkata"
   },
   "weekday": {
-    "english": "Tuesday",
-    "sanskrit": "Mangalavara",
-    "number": 2
+    "english": "Wednesday",
+    "sanskrit": "Budhavara",
+    "number": 3
   },
   "sun": {
-    "sunrise": "2026-12-08T06:33:37.829181+05:30",
-    "sunset": "2026-12-08T17:49:06.057795+05:30",
-    "day_duration_hours": 11.2578
+    "sunrise": "2026-12-09T06:34:11.102749+05:30",
+    "sunset": "2026-12-09T17:49:26.214676+05:30",
+    "day_duration_hours": 11.2542
   },
   "tithi": {
-    "number": 30,
-    "name": "Krishna Amavasya",
-    "paksha": "Krishna",
-    "start": "2026-12-08T04:13:04.284300+05:30",
-    "end": "2026-12-09T06:21:51.627701+05:30"
+    "number": 1,
+    "name": "Shukla Pratipada",
+    "paksha": "Shukla",
+    "start": "2026-12-09T06:21:51.503139+05:30",
+    "end": "2026-12-10T08:46:32.459795+05:30"
   },
   "nakshatra": {
-    "number": 17,
-    "name": "Anuradha",
-    "pada": 3,
-    "lord": "Saturn",
-    "start": "2026-12-07T15:48:02.233666+05:30",
-    "end": "2026-12-08T18:16:10.612210+05:30"
+    "number": 18,
+    "name": "Jyeshtha",
+    "pada": 2,
+    "lord": "Mercury",
+    "start": "2026-12-08T18:16:10.487688+05:30",
+    "end": "2026-12-09T21:00:29.178733+05:30"
   },
   "yoga": {
-    "number": 7,
-    "name": "Sukarma",
-    "start": "2026-12-07T07:46:16.765023+05:30",
-    "end": "2026-12-08T08:06:11.198295+05:30"
+    "number": 8,
+    "name": "Dhriti",
+    "start": "2026-12-08T08:06:11.073774+05:30",
+    "end": "2026-12-09T08:39:25.311679+05:30"
   },
   "karana": {
-    "number": 9,
-    "name": "Chatushpada",
-    "start": "2026-12-08T04:13:04.284300+05:30",
-    "end": "2026-12-08T17:15:17.877889+05:30"
+    "number": 11,
+    "name": "Kimstughna",
+    "start": "2026-12-09T06:21:51.503139+05:30",
+    "end": "2026-12-09T19:32:24.315465+05:30"
   },
   "masa": {
     "number": 8,
     "name": "Kārttika",
     "is_adhik": false,
-    "paksha": "Krishna"
+    "paksha": "Shukla"
   },
   "samvat": {
     "vikram": 2083,
@@ -62,26 +62,26 @@
   },
   "rahu_kalam": {
     "name": "Rahu Kalam",
-    "start": "2026-12-08T15:00:13.889176+05:30",
-    "end": "2026-12-08T16:24:39.899195+05:30",
+    "start": "2026-12-09T12:11:48.662756+05:30",
+    "end": "2026-12-09T13:36:13.052748+05:30",
     "is_auspicious": false
   },
   "yama_gandam": {
     "name": "Yama Gandam",
-    "start": "2026-12-08T13:35:47.879197+05:30",
-    "end": "2026-12-08T15:00:13.889176+05:30",
+    "start": "2026-12-09T15:00:37.442739+05:30",
+    "end": "2026-12-09T16:25:01.832731+05:30",
     "is_auspicious": false
   },
   "gulika_kalam": {
     "name": "Gulika Kalam",
-    "start": "2026-12-08T12:11:21.869178+05:30",
-    "end": "2026-12-08T13:35:47.879197+05:30",
+    "start": "2026-12-09T10:47:24.272764+05:30",
+    "end": "2026-12-09T12:11:48.662756+05:30",
     "is_auspicious": false
   },
   "abhijit_muhurat": {
     "name": "Abhijit Muhurat",
-    "start": "2026-12-08T11:48:50.933194+05:30",
-    "end": "2026-12-08T12:33:52.805201+05:30",
+    "start": "2026-12-09T11:49:18.158755+05:30",
+    "end": "2026-12-09T12:34:19.166756+05:30",
     "is_auspicious": true
   },
   "durmuhurta": [],
